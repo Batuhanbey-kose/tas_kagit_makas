@@ -30,7 +30,7 @@ Kullanılan `random` modülü, Python ile birlikte gelen **standart bir kütüph
 ## ▶️ Oyunu Başlat
 
 ```bash
-python taş-kağıt-makas.py
+python "taş_kağıt_makas.py"
 ```
 
 ---
