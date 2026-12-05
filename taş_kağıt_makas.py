@@ -8,7 +8,11 @@ while True:
     kullanıcı_hamlesi = input("\ntaş kağıt makas oyununa hoşgeldiniz, lütfen seçiminizi yapınız: \n").lower()
     
     if kullanıcı_hamlesi =="setpoints":
-        points= int(input("\nkaç puan ekleyeyim?\n"))
+        try:
+            points = int(input("\nkaç puan ekleyeyim?\n"))
+        except ValueError:
+            print("Lütfen puan için bir tam sayı giriniz.")
+            continue
         kullanıcı_skor += points
         print("\nhile başarıyla kullanılmıştır\n")
         continue
