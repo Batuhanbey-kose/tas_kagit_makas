@@ -5,7 +5,11 @@ kullanıcı_skor=0
 bilgisayar_skor=0
 
 while True:
-    kullanıcı_hamlesi = input("\ntaş kağıt makas oyununa hoşgeldiniz, lütfen seçiminizi yapınız: \n").lower()
+    kullanıcı_hamlesi = input("\ntaş kağıt makas oyununa hoşgeldiniz, lütfen seçiminizi yapınız (çıkış: q): \n").lower()
+
+    if kullanıcı_hamlesi == "q":
+        print("oyun bitti")
+        break
     
     if kullanıcı_hamlesi =="setpoints":
         try:
