@@ -28,7 +28,7 @@ while True:
               "'setpoints' - sizden kac puan eklemek ıstedıgınızı sorar ve skorunuza yansır")
         continue
     if kullanıcı_hamlesi not in secenekler:
-        print("\lütfen geçerli bir seçim yapınız! \n")
+        print("\nlütfen geçerli bir seçim yapınız! \n")
         continue
     hamle = random.choice(secenekler)
 
