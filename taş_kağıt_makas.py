@@ -1,11 +1,19 @@
 import random
 
+
+def girdi_al(istem):
+    try:
+        return input(istem)
+    except EOFError:
+        raise SystemExit(0) from None
+
+
 secenekler = ["taş","kağıt","makas"]
 kullanıcı_skor=0
 bilgisayar_skor=0
 
 while True:
-    kullanıcı_hamlesi = input("\ntaş kağıt makas oyununa hoşgeldiniz, lütfen seçiminizi yapınız (çıkış: q): \n").lower()
+    kullanıcı_hamlesi = girdi_al("\ntaş kağıt makas oyununa hoşgeldiniz, lütfen seçiminizi yapınız (çıkış: q): \n").lower()
 
     if kullanıcı_hamlesi == "q":
         print("oyun bitti")
@@ -13,7 +21,7 @@ while True:
     
     if kullanıcı_hamlesi =="setpoints":
         try:
-            points = int(input("\nkaç puan ekleyeyim?\n"))
+            points = int(girdi_al("\nkaç puan ekleyeyim?\n"))
         except ValueError:
             print("Lütfen puan için bir tam sayı giriniz.")
             continue
@@ -47,7 +55,7 @@ while True:
     print(f"\npuan durumu: kullanıcı={kullanıcı_skor} bilgisayar={bilgisayar_skor}")
 
     while True:
-        reset = input("\n puan sıfırlamak ıstersen 'yes' yaz, devam etmek için enter tıkla geç\n")
+        reset = girdi_al("\n puan sıfırlamak ıstersen 'yes' yaz, devam etmek için enter tıkla geç\n")
         if reset =="yes":
             kullanıcı_skor=0
             bilgisayar_skor=0
@@ -59,7 +67,7 @@ while True:
             print("lütfen geçerli bir seçim yapınız(yes/enter)")
 
     while True:
-        durum = input("tekrar oynamak istiyorsanız 't', cıkmak ıstıyorsanız 'q' yazınız: \n")
+        durum = girdi_al("tekrar oynamak istiyorsanız 't', cıkmak ıstıyorsanız 'q' yazınız: \n")
         if durum =="t":
             break
         elif durum=="q":
